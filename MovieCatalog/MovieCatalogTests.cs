@@ -28,6 +28,7 @@ namespace MovieCatalog
             RestRequest request = new RestRequest("/api/User/Authentication", Method.Post);
             request.AddJsonBody(new {email, password});
             RestResponse response = client.Execute(request);
+
             if (response.StatusCode == HttpStatusCode.OK)
             {
                 var content = JsonSerializer.Deserialize<JsonElement>(response.Content);
