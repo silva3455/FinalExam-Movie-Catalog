@@ -49,6 +49,7 @@ namespace MovieCatalog
         [Order(1)]
         [Test]
         public void CreateMovieWithRequiredFields_ShouldReturnSuccess()
+        //adding some comments for testting purposes
         {
             MovieDTO movieData = new MovieDTO()
             {
